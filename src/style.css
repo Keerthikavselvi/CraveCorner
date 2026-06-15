@@ -1,0 +1,739 @@
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 30px solid white;
+    font-weight:500;
+    font-family: 'Inter', sans-serif;
+    padding-bottom: 40px;
+    font-size:x-large;
+   border-bottom: 1px solid whitesmoke;
+}
+.dot{
+    display:inline;
+    color:orange;
+    justify-items:flex-end;
+}
+
+@font-face {
+    font-family: lobster;
+    src: url("fonts/Lobster-Regular.ttf");
+}
+   .leftside{
+    text-align:left;
+    margin-left: 50px;
+    font-family:lobster;
+    
+    
+   }
+   .menu {
+    display: flex;
+    gap: 30px;
+    font-weight: 450;
+    font-size: large;
+    align-content: center;
+    
+     }
+    .menu a{
+        text-decoration: none;
+        font: bold;
+        color:#000000 !important
+        
+     }
+
+.imgicon img{
+    width: 30px;
+    height: 30px;
+    padding: 0;
+    margin: 0;
+    margin-right: 25px;
+    
+}
+   
+.align {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 50px;
+}
+
+.left{
+    width: 50%;
+    color: #000;
+}
+
+.right{
+    position: relative;
+    width: 50%;
+}
+
+ .right .bgimg
+ {
+       width: 550px;
+       border-radius: 20px;
+       z-index: 1;
+        margin-top: 140px;
+    }
+    .right .chefimage{
+        position: absolute;   /* place over background */
+         bottom: 0;            /* adjust position */
+        right: 2px;          /* move left/right */
+        width: 600px;
+        z-index: 2;
+        margin-right: 20px;
+        margin-bottom: 8px;
+        
+        display: block;
+    }
+    
+    .cabbage{
+        position: absolute;
+        width: 80px;
+        top: 120px;
+        right: 20px;
+     }
+     .onion{
+        position: absolute;
+        width: 55px;
+        top: 80px;
+        right: 130px;
+     }
+
+     .meat{
+        position: absolute;
+        width: 100px;
+        top:70px;
+        left: 30px;
+     }
+
+     .tomato{
+        position: absolute;
+        width: 45px;
+        top: 450px;
+        right: 540px;
+     }
+
+     @font-face {
+        font-family: myfont;
+        src: url("fonts/myfont.ttf");
+     }
+.sentence{
+     margin-top: 100px;
+     margin-left: 50px;
+     font-size:45px;
+     font-family: "myfont";
+     font-weight: bolder;
+    }
+    .wording{
+        margin-left: 50px;
+        font-size: 20px;
+        font-weight: 100;
+        color: gray;
+    }
+    .btn{
+    margin-top: 25px;
+    margin-left: 4px;
+    padding: 25px 45px;
+    background-color: #000;
+    color: beige;
+    border: none;
+    border-radius: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    font-size: 15px;
+    display: inline-block;
+    } 
+   
+    .heading{
+     font-family:"myfont";
+     margin-top: 100px;
+    text-align: center;
+    font-weight:bolder;
+    font-size: 45px;
+    }
+    
+
+    .banner{
+        width: 100%;
+        height: 700px;
+       margin-top: 40px;
+        background-image: url("../chef background.png");
+        background-size: cover;
+        background-position: center;
+        justify-content: center;
+        align-items: center;
+        
+    }
+    .para{
+        font-size:20px;
+        font-weight: 200;
+        text-align:center;
+        color: gray;
+       
+    }
+    
+        .main{
+            display: flex;
+            position:relative;
+            width: fit-content;
+        }
+    .items{
+        display: flex;
+        position: absolute;
+         }
+         
+    .items img{
+        width: 270px;
+        height: 270px;
+        margin-left: 40px;
+        margin-top: 100px;
+    }
+    
+    .itemcom{
+        display: flex;
+        position: absolute;
+    }
+    .itemcom img{
+        margin-top: 370px;
+        margin-left: 35px;
+        width: 277px;
+    }
+    .above{
+        display: flex;
+        position: absolute;
+
+    }
+    .above img{
+       margin-left: 40px;
+        width: 270px;
+        margin-top: 43px;
+        
+    
+        
+    }
+     .banner .instabtn{
+       margin-top: 550px;
+       margin-left: 550px;
+       padding: 15px 25px;
+       background-color: #000;
+       color: beige;
+       justify-content: center;
+       box-shadow: 20px 20px rgba(0, 0, 0, 0.0);
+       border-radius: 15px;
+       transition: all 0.3s ease;
+       width: fit-content;
+       font-size: 15px;
+       display: flex;
+       align-items: center;
+     }  
+     
+     .instabtn img{
+        width: 30px;
+        
+        } 
+
+        @font-face{
+            font-family: bold;
+            src: url("fonts/SF-Pro-Text-Bold.otf");
+        }
+        .below{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 50px;
+        }
+        @font-face {
+            font-family: bold;
+            src: url("fonts/SF-Pro-Text-Bold.otf");
+        }
+        .par{
+        width: 50%;
+        font-family: bold;
+        font-size: 45px;
+        
+        }
+        .inside{
+            width: 45%;
+            color: gray;
+            margin-right: 25px;
+            }
+
+        .bottom{
+            position: relative;
+            display: flex;
+            gap: 25px;
+        }
+        .firstimg{
+            width: 260px;
+            margin-left: 50px;
+            gap: 2px;
+        }
+        .likeimg{
+            position: absolute;
+            width: 25px;
+            margin-left: 220px;
+            top: 10px;
+            background-color: azure;
+            padding:12px;
+            border-radius: 50%;
+        }
+        .secondimg{
+           
+            width: 260px;
+            
+        }
+        .unlikeimg{
+            position: absolute;
+            width: 25px;
+            margin-left: 520px;
+            top: 10px;
+            background-color: azure;
+            padding:12px;
+            border-radius: 50%;
+        }
+        .third{
+            position: relative;
+            width: 260px;
+            gap:2px
+        }
+        .thirdlike{
+             position: absolute;
+            width: 25px;
+            margin-left: 840px;
+            top: 10px;
+            background-color: azure;
+            padding:12px;
+            border-radius: 50%;
+        }
+        .fourth{
+             width: 260px;
+           
+        }
+        .fourthimg{
+            position: absolute;
+            width: 25px;
+            margin-left: 1120px;
+            top: 10px;
+            background-color: azure;
+            padding:12px;
+            border-radius: 50%;
+        }
+        .imgname{
+            position: relative;
+            display: flex;
+        }
+        .btm{
+            display: flex;
+            position: absolute;
+            font-family: bold;
+            font-size: medium;
+            margin-left: 50px;
+        }
+        .secondbtm{
+            display: flex;
+            position: absolute;
+            margin-left:340px ;
+            font-family: bold;
+            font-size: medium;
+        }
+        .third{
+            display: flex;
+            position: absolute;
+            margin-left:620px ;
+            font-family: bold;
+            font-size: medium;
+        }
+        .fourth{
+            display: flex;
+            position: absolute;
+            margin-left:920px ;
+            font-family: bold;
+            font-size: medium;
+        }
+        
+        .timer{
+            display: flex;
+            position: relative;
+        }
+        .timerimg{
+            position: relative;
+            width:20px;
+            height: min-content;
+            margin-top: 87px;
+            margin-left: 50px;
+        }
+        .minutes{
+            position: absolute;
+            display: flex;
+            margin-top:85px ;
+            margin-left: 80px;
+            color: gray;
+            font-size: larger;
+            }
+            .fork{
+                width: 50px;
+                height: 30px;
+                margin-top: 80px;
+                margin-left: 100px;
+            }
+            .message{
+                position: relative;
+                width:25px;
+                height: min-content;
+                margin-top: 85px;
+                font-size: larger;
+                color: gray;
+            }
+            .secondtimer{
+                 position: relative;
+                width:20px;
+                height: min-content;
+                margin-top: 87px;
+                margin-left: 90px;
+            }
+            .secondminutes{
+                position: absolute;
+            display: flex;
+            margin-top:85px ;
+            margin-left: 370px;
+            color: gray;
+            font-size: larger;
+            }
+            .secondfork{
+                 width: 50px;
+                height: 30px;
+                margin-top: 80px;
+                margin-left: 100px;
+            }
+            .secondmessage{
+                 position: relative;
+                width:25px;
+                height: min-content;
+                margin-top: 85px;
+                font-size: larger;
+                color: gray;
+            }
+            .thirdtimer{
+                position: relative;
+                width:20px;
+                height: min-content;
+                margin-top: 87px;
+                margin-left: 100px;
+            }
+            .thirdminutes{
+                position: absolute;
+            margin-top:85px ;
+            margin-left: 660px;
+            color: gray;
+            font-size: larger;
+            }
+            .thirdfork{
+                width: 50px;
+                height: 30px;
+                margin-top: 80px;
+                margin-left: 95px;
+            }
+            .thirdmessage{
+                position: relative;
+                width:25px;
+                height: min-content;
+                margin-top: 85px;
+                font-size: larger;
+                color: gray;
+            }
+            .fourthtimer{
+                position: relative;
+                width:20px;
+                height: min-content;
+                margin-top: 87px;
+                margin-left: 100px;
+            }
+            .fourthminutes{
+                position: absolute;
+            margin-top:85px ;
+            margin-left: 950px;
+            color: gray;
+            font-size: larger;
+            }
+            .fourthfork{
+                width: 50px;
+                height: 30px;
+                margin-top: 80px;
+                margin-left: 100px;
+            }
+            .fourthmessage{
+                position: relative;
+                width:25px;
+                height: min-content;
+                margin-top: 85px;
+                font-size: larger;
+                color: gray;
+            }
+            .bottom2{
+                position: relative;
+                display: flex;
+                gap: 25px;
+                margin-top: 20px;
+            }
+            .five{
+                width: 270px;
+                margin-left: 50px;
+            }
+            .fifth{
+                position: absolute;
+                width: 25px;
+                margin-left: 270px;
+                top: 10px;
+                background-color: azure;
+                padding:12px;
+                border-radius: 50%;
+            }
+            .six{
+                width: 270px;
+            }
+            .sixth{
+                position: absolute;
+                width: 25px;
+                margin-left: 530px;
+                top: 10px;
+                background-color: azure;
+                padding:12px;
+                border-radius: 50%;
+            }
+            .seven{
+                width: 270px;
+            }
+            .seventh{
+                 position: absolute;
+            width: 25px;
+            margin-left: 820px;
+            top: 10px;
+            background-color: azure;
+            padding:12px;
+            border-radius: 50%;
+            }
+            .eight{
+                width: 270px;
+            }
+            .eighth{
+                 position: absolute;
+            width: 25px;
+            margin-left: 1120px;
+            top: 10px;
+            background-color: azure;
+            padding:12px;
+            border-radius: 50%;
+            }
+            .imgname2{
+                position: relative;
+                display: flex;
+            }
+            .fifthname{
+                
+            position: absolute;
+            font-family: bold;
+            font-size: medium;
+            margin-left: 50px;
+            }
+            .sixthname{
+             display: flex;
+            position: absolute;
+            margin-left: 350px;
+            font-family: bold;
+            font-size: medium;
+            }
+            .seventhname{
+                 position: absolute;
+            margin-left:640px ;
+            font-family: bold;
+            font-size: medium;
+            }
+            .eighthname{
+            position: absolute;
+            margin-left:950px ;
+            font-family: bold;
+            font-size: medium;
+        }
+
+        .timer2{
+            position: relative;
+            display: flex;
+        }
+        .fifthtimerimg{
+             position: relative;
+                width:20px;
+                height: min-content;
+                margin-top: 87px;
+                margin-left: 50px;
+        }
+        .sixthtimerimg{
+                 position: relative;
+                width:20px;
+                height: min-content;
+                margin-top: 87px;
+                margin-left: 110px;
+            }
+            .sixthminutes{
+                position: absolute;
+               margin-top:85px ;
+                margin-left: 390px;
+                color: gray;
+                font-size: larger;
+            }
+            .seventimerimg{
+                position: relative;
+                width:20px;
+                height: min-content;
+                margin-top: 87px;
+                margin-left: 100px;
+            }
+            .sevenminutes{
+               position: absolute;
+            margin-top:85px ;
+            margin-left: 680px;
+            color: gray;
+            font-size: larger;
+            }
+            .eightimerimg{
+                position: relative;
+                width:20px;
+                height: min-content;
+                margin-top: 87px;
+                margin-left: 110px;
+            }
+            .eightminutes{
+                position: absolute;
+            margin-top:85px ;
+            margin-left: 980px;
+            color: gray;
+            font-size: larger;
+            }
+
+            .bottomlayer{
+                position: relative;
+                width: 95%;
+                height: 340px;
+                margin-top: 40px;
+                background-image: url("../bottom_bg.png");
+                background-size: cover;
+                background-position: center;
+                justify-content: center;
+                align-items: center;
+                border-radius: 30px;
+                margin-left: 30px;
+            }
+            .title{
+                position:absolute;
+                margin-left: 300px;
+                font-family: bold;
+                font-size: 50px;
+                font-weight: 900px;
+            }
+            .sub{
+               position: absolute;
+               margin-left: 250px;
+               top: 130px;
+                color: gray;
+                font-size: large;
+            }
+            .email_form input{
+                position: relative;
+                padding: 10px;
+                width: 420px;
+                height: 70px;
+                border-radius: 25px;
+                border:white;
+                top:220px ;
+                margin-left: 400px;
+                
+            }
+            .email_form button{
+                display: flex;
+                position: absolute;
+                padding: 25px 55px;
+                background-color:black;
+                color: beige;
+                border-radius: 15px;
+                top:230px ;
+                margin-left: 650px;
+                }
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 30px solid white;
+    font-weight:500;
+    font-family: 'Inter', sans-serif;
+    padding-bottom: 40px;
+    font-size:x-large;
+    border-bottom: 1px solid whitesmoke;
+    }
+ .dot{
+    display:inline;
+    color:orange;
+    justify-items:flex-end;
+}
+
+@font-face {
+    font-family: lobster;
+    src: url("fonts/Lobster-Regular.ttf");
+}
+   .leftside2{
+    text-align:left;
+    margin-left: 50px;
+    margin-top: 30px;
+    font-family:lobster;
+    
+    
+   }
+   .menu2 {
+    display: flex;
+    gap: 30px;
+    font-weight: 450;
+    font-size: large;
+    align-content: center;
+    margin-right: 40px;
+    
+     }
+    .menu2 a{
+        text-decoration: none;
+        font: bold;
+        color:#000000 !important
+        }
+        .parg{
+           font-weight: 900;
+            font-size: small;
+            font-family: 'Inter', sans-serif;
+           color: grey;
+           bottom: 50px;
+        }
+.footer2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 30px solid white;
+    font-weight:500;
+    font-family: 'Inter', sans-serif;
+    padding-bottom: 40px;
+    font-size:large;
+    margin-left: 450px;
+    color: gray;
+}
+.title2{
+    display:inline;
+    color:red;
+    justify-items:flex-end;
+}
+.imgicon2{
+    display: flex;
+    width: 55px;
+    height: 25px;
+    padding: 0;
+    margin: 0;
+    margin-right: 95px;
+    gap: 20px;
+   
+    
+}
+
+        
